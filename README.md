@@ -4,8 +4,8 @@
 
 <p align="center">
   <a href="https://github.com/konarkm68"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/konarkm68/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:info.kmittal@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <p align="center">
@@ -117,7 +117,7 @@ I'm especially interested in where **Automation, DevOps, Cloud Computing, and Ar
 
 **Open to Automation · DevOps · Cloud · SRE roles and collaborations**
 
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"><img src="https://img.shields.io/badge/Let's%20Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Let's Connect" /></a>
-<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email%20Me-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email Me" /></a>
+<a href="https://www.linkedin.com/in/konarkm68/"><img src="https://img.shields.io/badge/Let's%20Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Let's Connect" /></a>
+<a href="mailto:info.kmittal@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email Me" /></a>
 
 </div>
