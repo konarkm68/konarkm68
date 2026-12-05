@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/konark-headline.svg" alt="Hi, I'm Konark Mittal" width="100%" />
+  <img src="./assets/konarkm68-headline.svg" alt="Hi, I'm Konark Mittal" width="100%" />
 </p>
 
 <p align="center">
