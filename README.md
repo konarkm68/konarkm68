@@ -32,61 +32,107 @@ I'm especially interested in where **Automation, DevOps, Cloud Computing, and Ar
 
 ## 🧭 Skills & Tools
 
-**⚙️ Automation & Scripting**<br>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell" />
-<img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" alt="Ansible" />
-<img src="https://img.shields.io/badge/Power%20Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white" alt="Power Automate" />
-<img src="https://img.shields.io/badge/REST%20APIs-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white" alt="APIs" />
-
-**🔄 DevOps & Infrastructure as Code**<br>
-<img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white" alt="Azure DevOps" />
-<img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
-<img src="https://img.shields.io/badge/Infrastructure%20as%20Code-374151?style=flat-square&logo=hashicorp&logoColor=white" alt="IaC" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-
-**☁️ Cloud Platforms**<br>
-<img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Microsoft Azure" />
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
-
-**🤖 Artificial Intelligence**<br>
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-8B5CF6?style=flat-square" alt="AI" />
-<img src="https://img.shields.io/badge/Agentic%20AI%20Development-6D28D9?style=flat-square" alt="Agentic AI" />
-
-**📈 Observability & Monitoring**<br>
-<img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" />
-<img src="https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white" alt="Splunk" />
-<img src="https://img.shields.io/badge/Moogsoft-2E3440?style=flat-square" alt="Moogsoft" />
-<img src="https://img.shields.io/badge/SolarWinds-F99D1C?style=flat-square" alt="SolarWinds" />
-<img src="https://img.shields.io/badge/Syslog%20%2F%20Syslog--ng-4B5563?style=flat-square" alt="Syslog" />
-
-**🐧 Operating Systems**<br>
-<img src="https://img.shields.io/badge/RHEL-EE0000?style=flat-square&logo=redhat&logoColor=white" alt="RHEL" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-
-**🌐 Networking & Security**<br>
-<img src="https://img.shields.io/badge/Cisco%20Networking-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco Networking" />
-<img src="https://img.shields.io/badge/Cisco%20Wireless-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco Wireless" />
-<img src="https://img.shields.io/badge/Cisco%20Firepower-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco Firepower" />
-<img src="https://img.shields.io/badge/Cisco%20ISE-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco ISE" />
-<img src="https://img.shields.io/badge/SD--WAN-0F766E?style=flat-square" alt="SD-WAN" />
-<img src="https://img.shields.io/badge/Zscaler%20ZTE-2563EB?style=flat-square&logo=zscaler&logoColor=white" alt="Zscaler" />
-<img src="https://img.shields.io/badge/Infoblox-15803D?style=flat-square" alt="Infoblox" />
-<img src="https://img.shields.io/badge/DNS%20%C2%B7%20DHCP%20%C2%B7%20IPAM-475569?style=flat-square" alt="DNS DHCP IPAM" />
-
-**🤝 Collaboration**<br>
-<img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" />
-<img src="https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white" alt="Confluence" />
-<img src="https://img.shields.io/badge/Problem%20Solving-059669?style=flat-square" alt="Problem Solving" />
-<img src="https://img.shields.io/badge/Collaborative%20Problem%20Solving-047857?style=flat-square" alt="Collaborative Problem Solving" />
+<table>
+  <tr>
+    <th align="left" width="200">Category</th>
+    <th align="left">Tools & Technologies</th>
+  </tr>
+  <tr>
+    <td>⚙️ <b>Automation & Scripting</b></td>
+    <td>
+      <a href="https://www.python.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="18" alt="" /> Python</a> &ensp;
+      <a href="https://learn.microsoft.com/powershell/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" height="18" alt="" /> PowerShell</a> &ensp;
+      <a href="https://www.ansible.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ansible/ansible-original.svg" height="18" alt="" /> Ansible</a> &ensp;
+      <a href="https://www.microsoft.com/power-platform/products/power-automate">⚡ Power Automate</a> &ensp;
+      🔌 REST APIs
+    </td>
+  </tr>
+  <tr>
+    <td>🔄 <b>DevOps & IaC</b></td>
+    <td>
+      <a href="https://azure.microsoft.com/products/devops/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuredevops/azuredevops-original.svg" height="18" alt="" /> Azure DevOps</a> &ensp;
+      <a href="https://www.terraform.io/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg" height="18" alt="" /> Terraform</a> &ensp;
+      <a href="https://git-scm.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="18" alt="" /> Git</a> &ensp;
+      🏗️ Infrastructure as Code
+    </td>
+  </tr>
+  <tr>
+    <td>☁️ <b>Cloud Platforms</b></td>
+    <td>
+      <a href="https://azure.microsoft.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" height="18" alt="" /> Microsoft Azure</a> &ensp;
+      <a href="https://aws.amazon.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="18" alt="" /> AWS</a>
+    </td>
+  </tr>
+  <tr>
+    <td>🤖 <b>Artificial Intelligence</b></td>
+    <td>🧠 Artificial Intelligence &ensp; 🕹️ Agentic AI Development</td>
+  </tr>
+  <tr>
+    <td>📈 <b>Observability</b></td>
+    <td>
+      <a href="https://grafana.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grafana/grafana-original.svg" height="18" alt="" /> Grafana</a> &ensp;
+      <a href="https://www.splunk.com/"><img src="https://cdn.simpleicons.org/splunk/65A637" height="18" alt="" /> Splunk</a> &ensp;
+      🚨 Moogsoft &ensp;
+      <a href="https://www.solarwinds.com/">📡 SolarWinds</a> &ensp;
+      <a href="https://www.syslog-ng.com/">📜 Syslog / Syslog-ng</a>
+    </td>
+  </tr>
+  <tr>
+    <td>🐧 <b>Operating Systems</b></td>
+    <td>
+      <a href="https://www.redhat.com/technologies/linux-platforms/enterprise-linux"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redhat/redhat-original.svg" height="18" alt="" /> RHEL</a> &ensp;
+      <a href="https://www.kernel.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="18" alt="" /> Linux</a>
+    </td>
+  </tr>
+  <tr>
+    <td>🌐 <b>Networking & Security</b></td>
+    <td>
+      <a href="https://www.cisco.com/"><img src="https://cdn.simpleicons.org/cisco/1BA0D7" height="18" alt="" /> Cisco Networking · Wireless · Firepower · ISE</a> &ensp;
+      <a href="https://www.zscaler.com/"><img src="https://cdn.simpleicons.org/zscaler/2563EB" height="18" alt="" /> Zscaler ZTE</a> &ensp;
+      <a href="https://www.infoblox.com/">🧭 Infoblox</a> &ensp;
+      🔀 SD-WAN &ensp;
+      🗂️ DNS · DHCP · IPAM
+    </td>
+  </tr>
+  <tr>
+    <td>🤝 <b>Collaboration</b></td>
+    <td>
+      <a href="https://www.atlassian.com/software/jira"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" height="18" alt="" /> Jira</a> &ensp;
+      <a href="https://www.atlassian.com/software/confluence"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/confluence/confluence-original.svg" height="18" alt="" /> Confluence</a> &ensp;
+      🧩 Problem Solving &ensp;
+      👥 Collaborative Problem Solving
+    </td>
+  </tr>
+</table>
 
 ## 🚀 Featured Projects
 
-| Project | Description | Tech Focus | Status |
-| :--- | :--- | :--- | :---: |
-| [**NetTS**](REPO_LINK) | Network Troubleshooter that automates DNS lookups, subnet calculation, and connectivity diagnostics in one application. | `Python` `Automation` | 🟢 Completed |
-| [**AIO Productivity**](REPO_LINK) | All-in-one productivity app that unifies multiple everyday utilities into a single workspace. | `Python` `GUI` | 🟢 Completed |
-| [**ASK Retail Billing**](https://github.com/konarkm68/ASK-Retail-Billing) | Billing system for retail stores covering invoices, inventory, and customer records. | `Python` `MySQL` | 🟢 Completed |
+<table>
+  <tr>
+    <th align="left">Project</th>
+    <th align="left">What It Does</th>
+    <th align="left">Built With</th>
+    <th align="center">Status</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/konarkm68?tab=repositories&q=NetTS"><b>NetTS</b></a></td>
+    <td>Network Troubleshooter that automates DNS lookups, subnet calculation, and connectivity diagnostics in one application.</td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="18" alt="" /> Python</td>
+    <td align="center"><img src="https://img.shields.io/badge/Completed-22C55E?style=flat-square" alt="Completed" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/konarkm68?tab=repositories&q=AIO"><b>AIO Productivity</b></a></td>
+    <td>All-in-one productivity app that unifies multiple everyday utilities into a single workspace.</td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="18" alt="" /> Python</td>
+    <td align="center"><img src="https://img.shields.io/badge/Completed-22C55E?style=flat-square" alt="Completed" /></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/konarkm68/ASK-Retail-Billing"><b>ASK Retail Billing</b></a></td>
+    <td>Billing system for retail stores covering invoices, inventory, and customer records.</td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="18" alt="" /> Python &ensp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="18" alt="" /> MySQL</td>
+    <td align="center"><img src="https://img.shields.io/badge/Completed-22C55E?style=flat-square" alt="Completed" /></td>
+  </tr>
+</table>
 
 <!--
 ## 🎓 Certifications
@@ -105,7 +151,7 @@ I'm especially interested in where **Automation, DevOps, Cloud Computing, and Ar
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/konarkm68?style=flat-square&logo=github&label=Followers&color=22D3EE" alt="Followers" />
+  <a href="https://github.com/konarkm68?tab=followers"><img src="https://img.shields.io/github/followers/konarkm68?style=flat-square&logo=github&label=Followers&color=22D3EE" alt="Followers" /></a>
   <img src="https://komarev.com/ghpvc/?username=konarkm68&style=flat-square&color=8B5CF6&label=Profile+Views" alt="Profile views" />
 </p>
 
