@@ -6,6 +6,7 @@
   <a href="https://github.com/konarkm68"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/konarkm68/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:info.kmittal@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <!-- <a href="./assets/Konark_Mittal_Resume.pdf"><img src="https://img.shields.io/badge/Resume-22C55E?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a> -->
 </p>
 
 <p align="center">
@@ -24,11 +25,13 @@ I'm especially interested in where **Automation, DevOps, Cloud Computing, and Ar
 
 </div>
 
-- ⚙️ **Automation:** Scripting and workflow automation with Python, PowerShell, Ansible, Power Automate, and APIs.
-- 🔄 **DevOps & IaC:** Infrastructure as Code with Terraform and delivery pipelines with Azure DevOps.
-- ☁️ **Cloud:** Building and managing resources on Microsoft Azure and AWS.
-- 📈 **Observability:** Monitoring, logging, and event correlation with Grafana, Splunk, Moogsoft, and SolarWinds.
-- 🤖 **AI for Ops:** Exploring Agentic AI to make operations smarter and more autonomous.
+<!--
+## 🔭 Currently
+
+- 🛠️ **Working on:** WHAT_YOU_ARE_BUILDING
+- 📚 **Learning:** WHAT_YOU_ARE_LEARNING
+- 🎯 **Goal:** YOUR_NEXT_GOAL
+-->
 
 ## 🧭 Skills & Tools
 
@@ -91,7 +94,7 @@ I'm especially interested in where **Automation, DevOps, Cloud Computing, and Ar
     <td>🌐 <b>Networking & Security</b></td>
     <td>
       <a href="https://www.cisco.com/"><img src="https://cdn.simpleicons.org/cisco/1BA0D7" height="18" alt="" /> Cisco Networking · Wireless · Firepower · ISE</a> &ensp;
-      <a href="https://www.zscaler.com/"><img src="https://cdn.simpleicons.org/zscaler/2563EB" height="18" alt="" /> Zscaler ZTE</a> &ensp;
+      <a href="https://www.zscaler.com/"><img src="https://api.iconify.design/mdi/shield-lock-outline.svg?color=%230090D4" height="18" alt="" /> Zscaler ZTE</a> &ensp;
       <a href="https://www.infoblox.com/"><img src="https://api.iconify.design/mdi/dns.svg?color=%2315803D" height="18" alt="" /> Infoblox</a> &ensp;
       <img src="https://api.iconify.design/mdi/wan.svg?color=%230F766E" height="18" alt="" /> SD-WAN &ensp;
       <img src="https://api.iconify.design/mdi/ip-network.svg?color=%2364748B" height="18" alt="" /> DNS · DHCP · IPAM
@@ -146,16 +149,27 @@ I'm especially interested in where **Automation, DevOps, Cloud Computing, and Ar
 </p>
 -->
 
-## 📊 GitHub Metrics
+## <img src="https://api.iconify.design/octicon/mark-github-16.svg?color=%2322D3EE" height="24" alt="" /> GitHub Metrics
 
 <p align="center">
   <img src="./github-metrics.svg" alt="GitHub metrics" width="100%" />
 </p>
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/konarkm68/konarkm68/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/konarkm68/konarkm68/output/github-snake.svg" alt="Contribution snake" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
   <a href="https://github.com/konarkm68?tab=followers"><img src="https://img.shields.io/github/followers/konarkm68?style=flat-square&logo=github&label=Followers&color=22D3EE" alt="Followers" /></a>
   <img src="https://komarev.com/ghpvc/?username=konarkm68&style=flat-square&color=8B5CF6&label=Profile+Views" alt="Profile views" />
 </p>
+
+---
+
+<div align="center">
 
 ### 🤝 Let's automate, simplify, and build reliable infrastructure together!
 
