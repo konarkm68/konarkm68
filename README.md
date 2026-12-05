@@ -156,73 +156,66 @@ I'm especially interested in where **Automation, DevOps, Cloud Computing, and Ar
     <th align="center" width="40"></th>
     <th align="left">Certification</th>
     <th align="left">Issuer</th>
-    <th align="center">Credential</th>
   </tr>
   <tr>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg" height="22" alt="" /></td>
     <td><b>Terraform Associate (004)</b></td>
     <td>HashiCorp</td>
-    <td align="center"><a href="CREDENTIAL_LINK">Verify</a></td>
   </tr>
   <tr>
     <td align="center"><img src="https://api.iconify.design/skill-icons/aws-dark.svg" height="22" alt="" /></td>
     <td><b>AWS Certified Cloud Practitioner (CLF-C02)</b></td>
     <td>Amazon Web Services</td>
-    <td align="center"><a href="CREDENTIAL_LINK">Verify</a></td>
   </tr>
   <tr>
     <td align="center"><img src="https://api.iconify.design/skill-icons/aws-dark.svg" height="22" alt="" /></td>
     <td><b>AWS Partner: Generative AI Essentials</b></td>
     <td>Amazon Web Services</td>
-    <td align="center"><a href="CREDENTIAL_LINK">Verify</a></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" height="22" alt="" /></td>
+    <td><b>Microsoft Certified: Azure Fundamentals (AZ-900)</b></td>
+    <td>Microsoft</td>
   </tr>
   <tr>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" height="22" alt="" /></td>
     <td><b>Microsoft Sovereign Cloud – Proficient</b></td>
     <td>Microsoft</td>
-    <td align="center"><a href="CREDENTIAL_LINK">Verify</a></td>
   </tr>
   <tr>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/google/google-original.svg" height="22" alt="" /></td>
     <td><b>Gemini Enterprise – Certified Partner Specialist: Agent Development</b></td>
     <td>Google Cloud</td>
-    <td align="center"><a href="CREDENTIAL_LINK">Verify</a></td>
   </tr>
   <tr>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/google/google-original.svg" height="22" alt="" /></td>
     <td><b>Gemini Enterprise – Certified Partner Specialist: Deployment</b></td>
     <td>Google Cloud</td>
-    <td align="center"><a href="CREDENTIAL_LINK">Verify</a></td>
   </tr>
   <tr>
     <td align="center"><img src="https://api.iconify.design/mdi/github.svg?color=%238B949E" height="22" alt="" /></td>
     <td><b>GitHub Foundations</b></td>
     <td>GitHub</td>
-    <td align="center"><a href="CREDENTIAL_LINK">Verify</a></td>
   </tr>
   <tr>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="22" alt="" /></td>
     <td><b>PCAP™ – Certified Associate in Python Programming</b></td>
     <td>Python Institute</td>
-    <td align="center"><a href="CREDENTIAL_LINK">Verify</a></td>
   </tr>
   <tr>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" height="22" alt="" /></td>
     <td><b>Postman API Fundamentals Student Expert</b></td>
     <td>Postman</td>
-    <td align="center"><a href="CREDENTIAL_LINK">Verify</a></td>
   </tr>
   <tr>
     <td align="center"><img src="https://api.iconify.design/mdi/dns.svg?color=%2315803D" height="22" alt="" /></td>
     <td><b>Infoblox Qualified DDI Professional (DDIP)</b></td>
     <td>Infoblox</td>
-    <td align="center"><a href="CREDENTIAL_LINK">Verify</a></td>
   </tr>
   <tr>
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" height="22" alt="" /></td>
     <td><b>CLE™ – Certified Entry-Level Programmer in C</b></td>
     <td>C++ Institute</td>
-    <td align="center"><a href="CREDENTIAL_LINK">Verify</a></td>
   </tr>
 </table>
 
