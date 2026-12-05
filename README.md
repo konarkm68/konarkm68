@@ -152,7 +152,8 @@ I'm especially interested in where **Automation, DevOps, Cloud Computing, and Ar
 ## <img src="https://api.iconify.design/octicon/mark-github-16.svg?color=%2322D3EE" height="24" alt="" /> GitHub Metrics
 
 <p align="center">
-  <img src="./github-metrics.svg" alt="GitHub metrics" width="100%" />
+  <img src="./metrics-overview.svg" alt="GitHub overview" width="49%" align="top" />
+  <img src="./metrics-languages.svg" alt="Top languages" width="49%" align="top" />
 </p>
 
 <p align="center">
