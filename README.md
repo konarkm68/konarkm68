@@ -10,7 +10,14 @@
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=4000&pause=600&color=22D3EE&center=true&vCenter=true&width=650&lines=Automation+%26+DevOps+Engineer;Terraform+%C2%B7+Ansible+%C2%B7+Azure+DevOps+%C2%B7+Python;Exploring+Agentic+AI+for+Operations" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=4000&pause=600&color=22D3EE&center=true&vCenter=true&width=650&lines=Automation+%26+DevOps+Engineer;Terraform+%C2%B7+Ansible+%C2%B7+Azure+DevOps+%C2%B7+Python;Certified+in+Terraform%2C+AWS+%26+Azure;Exploring+Agentic+AI+for+Operations" alt="Typing SVG" /></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Certifications-12-8B5CF6?style=flat-square" alt="12 Certifications" />
+  <img src="https://img.shields.io/badge/HashiCorp-Terraform%20Associate-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform Associate" />
+  <img src="https://img.shields.io/badge/AWS-Cloud%20Practitioner-232F3E?style=flat-square" alt="AWS Cloud Practitioner" />
+  <img src="https://img.shields.io/badge/Microsoft-Azure%20Fundamentals-0078D4?style=flat-square" alt="Azure Fundamentals" />
 </p>
 
 ## 👨‍💻 About Me
