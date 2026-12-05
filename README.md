@@ -25,13 +25,9 @@ I'm especially interested in where **Automation, DevOps, Cloud Computing, and Ar
 
 </div>
 
-<!--
 ## 🔭 Currently
 
-- 🛠️ **Working on:** WHAT_YOU_ARE_BUILDING
-- 📚 **Learning:** WHAT_YOU_ARE_LEARNING
-- 🎯 **Goal:** YOUR_NEXT_GOAL
--->
+- 🛠️ **Working on:** an application and infrastructure reliability project built on DevOps, Infrastructure, and SRE principles.
 
 ## 🧭 Skills & Tools
 
@@ -47,7 +43,8 @@ I'm especially interested in where **Automation, DevOps, Cloud Computing, and Ar
       <a href="https://learn.microsoft.com/powershell/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" height="18" alt="" /> PowerShell</a> &ensp;
       <a href="https://www.ansible.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ansible/ansible-original.svg" height="18" alt="" /> Ansible</a> &ensp;
       <a href="https://www.microsoft.com/power-platform/products/power-automate"><img src="https://api.iconify.design/mdi/lightning-bolt-circle.svg?color=%230066FF" height="18" alt="" /> Power Automate</a> &ensp;
-      <img src="https://api.iconify.design/mdi/api.svg?color=%236BA539" height="18" alt="" /> REST APIs
+      <img src="https://api.iconify.design/mdi/api.svg?color=%236BA539" height="18" alt="" /> REST APIs &ensp;
+      <a href="https://www.postman.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" height="18" alt="" /> Postman</a>
     </td>
   </tr>
   <tr>
@@ -56,6 +53,7 @@ I'm especially interested in where **Automation, DevOps, Cloud Computing, and Ar
       <a href="https://azure.microsoft.com/products/devops/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuredevops/azuredevops-original.svg" height="18" alt="" /> Azure DevOps</a> &ensp;
       <a href="https://www.terraform.io/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg" height="18" alt="" /> Terraform</a> &ensp;
       <a href="https://git-scm.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="18" alt="" /> Git</a> &ensp;
+      <a href="https://github.com/features/actions"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" height="18" alt="" /> GitHub Actions</a> &ensp;
       <img src="https://api.iconify.design/mdi/file-code-outline.svg?color=%237B42BC" height="18" alt="" /> Infrastructure as Code
     </td>
   </tr>
@@ -70,7 +68,8 @@ I'm especially interested in where **Automation, DevOps, Cloud Computing, and Ar
     <td>🤖 <b>Artificial Intelligence</b></td>
     <td>
       <img src="https://api.iconify.design/mdi/brain.svg?color=%238B5CF6" height="18" alt="" /> Artificial Intelligence &ensp;
-      <img src="https://api.iconify.design/mdi/robot-outline.svg?color=%236D28D9" height="18" alt="" /> Agentic AI Development
+      <img src="https://api.iconify.design/mdi/robot-outline.svg?color=%236D28D9" height="18" alt="" /> Agentic AI Development &ensp;
+      <a href="https://cloud.google.com/gemini-enterprise"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/google/google-original.svg" height="18" alt="" /> Gemini Enterprise</a>
     </td>
   </tr>
   <tr>
@@ -121,33 +120,111 @@ I'm especially interested in where **Automation, DevOps, Cloud Computing, and Ar
     <th align="center">Status</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/konarkm68?tab=repositories&q=NetTS"><b>NetTS</b></a></td>
-    <td>Network Troubleshooter that automates DNS lookups, subnet calculation, and connectivity diagnostics in one application.</td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="18" alt="" /> Python</td>
+    <td><a href="https://github.com/konarkm68/netts"><b>NetTS</b></a><br><sub>Network Troubleshooter</sub></td>
+    <td>
+      Cross-platform network troubleshooting app for <b>Windows, Linux, and WSL</b>, using only open tools and key-less services.
+      <ul>
+        <li><b>Layered diagnosis</b> from adapter → gateway → internet → DNS → HTTPS, with a plain-language conclusion</li>
+        <li><b>Host tests:</b> ping, traceroute, packet loss & jitter, path MTU, TCP ports, TLS certificates, HTTP(S), WHOIS/RDAP</li>
+        <li><b>Continuous monitoring</b> of gateway and public resolvers to catch intermittent drops</li>
+        <li><b>WSL + Windows side by side</b> through PowerShell interop, with nothing installed on Windows</li>
+        <li>DNS resolver comparison, speed tests, HTML reports, CSV logs, offline mode, and a built-in <code>--doctor</code> self-check</li>
+        <li><b>CI/CD:</b> lint and tests on Ubuntu and Windows across Python 3.10–3.14, with tag-based releases</li>
+      </ul>
+    </td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="18" alt="" /> Python<br>
+      <img src="https://api.iconify.design/mdi/application-outline.svg?color=%2322D3EE" height="18" alt="" /> Flet<br>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" height="18" alt="" /> PowerShell<br>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" height="18" alt="" /> GitHub Actions<br>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" height="18" alt="" /> pytest
+    </td>
     <td align="center"><img src="https://img.shields.io/badge/Completed-22C55E?style=flat-square" alt="Completed" /></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/konarkm68?tab=repositories&q=AIO"><b>AIO Productivity</b></a></td>
-    <td>All-in-one productivity app that unifies multiple everyday utilities into a single workspace.</td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="18" alt="" /> Python</td>
-    <td align="center"><img src="https://img.shields.io/badge/Completed-22C55E?style=flat-square" alt="Completed" /></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/konarkm68/ASK-Retail-Billing"><b>ASK Retail Billing</b></a></td>
-    <td>Billing system for retail stores covering invoices, inventory, and customer records.</td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="18" alt="" /> Python &ensp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="18" alt="" /> MySQL</td>
-    <td align="center"><img src="https://img.shields.io/badge/Completed-22C55E?style=flat-square" alt="Completed" /></td>
+    <td><b>Reliability Project</b><br><sub>Application & Infrastructure</sub></td>
+    <td>Improving application and infrastructure reliability by applying DevOps, Infrastructure, and SRE principles.</td>
+    <td><sub>Coming soon</sub></td>
+    <td align="center"><img src="https://img.shields.io/badge/In%20Progress-F59E0B?style=flat-square" alt="In Progress" /></td>
   </tr>
 </table>
 
-<!--
 ## 🎓 Certifications
 
-<p>
-  <a href="CREDENTIAL_LINK_1"><img src="./assets/certifications/cert-1.png" width="80" alt="CERT_NAME_1"></a>
-  <a href="CREDENTIAL_LINK_2"><img src="./assets/certifications/cert-2.png" width="80" alt="CERT_NAME_2"></a>
-</p>
--->
+<table>
+  <tr>
+    <th align="center" width="40"></th>
+    <th align="left">Certification</th>
+    <th align="left">Issuer</th>
+    <th align="center">Credential</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg" height="22" alt="" /></td>
+    <td><b>Terraform Associate (004)</b></td>
+    <td>HashiCorp</td>
+    <td align="center"><a href="CREDENTIAL_LINK">Verify</a></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://api.iconify.design/skill-icons/aws-dark.svg" height="22" alt="" /></td>
+    <td><b>AWS Certified Cloud Practitioner (CLF-C02)</b></td>
+    <td>Amazon Web Services</td>
+    <td align="center"><a href="CREDENTIAL_LINK">Verify</a></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://api.iconify.design/skill-icons/aws-dark.svg" height="22" alt="" /></td>
+    <td><b>AWS Partner: Generative AI Essentials</b></td>
+    <td>Amazon Web Services</td>
+    <td align="center"><a href="CREDENTIAL_LINK">Verify</a></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" height="22" alt="" /></td>
+    <td><b>Microsoft Sovereign Cloud – Proficient</b></td>
+    <td>Microsoft</td>
+    <td align="center"><a href="CREDENTIAL_LINK">Verify</a></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/google/google-original.svg" height="22" alt="" /></td>
+    <td><b>Gemini Enterprise – Certified Partner Specialist: Agent Development</b></td>
+    <td>Google Cloud</td>
+    <td align="center"><a href="CREDENTIAL_LINK">Verify</a></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/google/google-original.svg" height="22" alt="" /></td>
+    <td><b>Gemini Enterprise – Certified Partner Specialist: Deployment</b></td>
+    <td>Google Cloud</td>
+    <td align="center"><a href="CREDENTIAL_LINK">Verify</a></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://api.iconify.design/mdi/github.svg?color=%238B949E" height="22" alt="" /></td>
+    <td><b>GitHub Foundations</b></td>
+    <td>GitHub</td>
+    <td align="center"><a href="CREDENTIAL_LINK">Verify</a></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="22" alt="" /></td>
+    <td><b>PCAP™ – Certified Associate in Python Programming</b></td>
+    <td>Python Institute</td>
+    <td align="center"><a href="CREDENTIAL_LINK">Verify</a></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" height="22" alt="" /></td>
+    <td><b>Postman API Fundamentals Student Expert</b></td>
+    <td>Postman</td>
+    <td align="center"><a href="CREDENTIAL_LINK">Verify</a></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://api.iconify.design/mdi/dns.svg?color=%2315803D" height="22" alt="" /></td>
+    <td><b>Infoblox Qualified DDI Professional (DDIP)</b></td>
+    <td>Infoblox</td>
+    <td align="center"><a href="CREDENTIAL_LINK">Verify</a></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" height="22" alt="" /></td>
+    <td><b>CLE™ – Certified Entry-Level Programmer in C</b></td>
+    <td>C++ Institute</td>
+    <td align="center"><a href="CREDENTIAL_LINK">Verify</a></td>
+  </tr>
+</table>
 
 ## <img src="https://api.iconify.design/octicon/mark-github-16.svg?color=%2322D3EE" height="24" alt="" /> GitHub Metrics
 
