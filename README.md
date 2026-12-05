@@ -43,8 +43,8 @@ I'm especially interested in where **Automation, DevOps, Cloud Computing, and Ar
       <a href="https://www.python.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="18" alt="" /> Python</a> &ensp;
       <a href="https://learn.microsoft.com/powershell/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" height="18" alt="" /> PowerShell</a> &ensp;
       <a href="https://www.ansible.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ansible/ansible-original.svg" height="18" alt="" /> Ansible</a> &ensp;
-      <a href="https://www.microsoft.com/power-platform/products/power-automate">⚡ Power Automate</a> &ensp;
-      🔌 REST APIs
+      <a href="https://www.microsoft.com/power-platform/products/power-automate"><img src="https://api.iconify.design/mdi/lightning-bolt-circle.svg?color=%230066FF" height="18" alt="" /> Power Automate</a> &ensp;
+      <img src="https://api.iconify.design/mdi/api.svg?color=%236BA539" height="18" alt="" /> REST APIs
     </td>
   </tr>
   <tr>
@@ -53,28 +53,31 @@ I'm especially interested in where **Automation, DevOps, Cloud Computing, and Ar
       <a href="https://azure.microsoft.com/products/devops/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuredevops/azuredevops-original.svg" height="18" alt="" /> Azure DevOps</a> &ensp;
       <a href="https://www.terraform.io/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg" height="18" alt="" /> Terraform</a> &ensp;
       <a href="https://git-scm.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="18" alt="" /> Git</a> &ensp;
-      🏗️ Infrastructure as Code
+      <img src="https://api.iconify.design/mdi/file-code-outline.svg?color=%237B42BC" height="18" alt="" /> Infrastructure as Code
     </td>
   </tr>
   <tr>
     <td>☁️ <b>Cloud Platforms</b></td>
     <td>
       <a href="https://azure.microsoft.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" height="18" alt="" /> Microsoft Azure</a> &ensp;
-      <a href="https://aws.amazon.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="18" alt="" /> AWS</a>
+      <a href="https://aws.amazon.com/"><img src="https://api.iconify.design/skill-icons/aws-dark.svg" height="18" alt="" /> AWS</a>
     </td>
   </tr>
   <tr>
     <td>🤖 <b>Artificial Intelligence</b></td>
-    <td>🧠 Artificial Intelligence &ensp; 🕹️ Agentic AI Development</td>
+    <td>
+      <img src="https://api.iconify.design/mdi/brain.svg?color=%238B5CF6" height="18" alt="" /> Artificial Intelligence &ensp;
+      <img src="https://api.iconify.design/mdi/robot-outline.svg?color=%236D28D9" height="18" alt="" /> Agentic AI Development
+    </td>
   </tr>
   <tr>
     <td>📈 <b>Observability</b></td>
     <td>
       <a href="https://grafana.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grafana/grafana-original.svg" height="18" alt="" /> Grafana</a> &ensp;
       <a href="https://www.splunk.com/"><img src="https://cdn.simpleicons.org/splunk/65A637" height="18" alt="" /> Splunk</a> &ensp;
-      🚨 Moogsoft &ensp;
-      <a href="https://www.solarwinds.com/">📡 SolarWinds</a> &ensp;
-      <a href="https://www.syslog-ng.com/">📜 Syslog / Syslog-ng</a>
+      <img src="https://api.iconify.design/mdi/bell-ring-outline.svg?color=%2300A3E0" height="18" alt="" /> Moogsoft &ensp;
+      <a href="https://www.solarwinds.com/"><img src="https://api.iconify.design/mdi/monitor-dashboard.svg?color=%23F99D1C" height="18" alt="" /> SolarWinds</a> &ensp;
+      <a href="https://www.syslog-ng.com/"><img src="https://api.iconify.design/mdi/text-box-search-outline.svg?color=%2394A3B8" height="18" alt="" /> Syslog / Syslog-ng</a>
     </td>
   </tr>
   <tr>
@@ -89,9 +92,9 @@ I'm especially interested in where **Automation, DevOps, Cloud Computing, and Ar
     <td>
       <a href="https://www.cisco.com/"><img src="https://cdn.simpleicons.org/cisco/1BA0D7" height="18" alt="" /> Cisco Networking · Wireless · Firepower · ISE</a> &ensp;
       <a href="https://www.zscaler.com/"><img src="https://cdn.simpleicons.org/zscaler/2563EB" height="18" alt="" /> Zscaler ZTE</a> &ensp;
-      <a href="https://www.infoblox.com/">🧭 Infoblox</a> &ensp;
-      🔀 SD-WAN &ensp;
-      🗂️ DNS · DHCP · IPAM
+      <a href="https://www.infoblox.com/"><img src="https://api.iconify.design/mdi/dns.svg?color=%2315803D" height="18" alt="" /> Infoblox</a> &ensp;
+      <img src="https://api.iconify.design/mdi/wan.svg?color=%230F766E" height="18" alt="" /> SD-WAN &ensp;
+      <img src="https://api.iconify.design/mdi/ip-network.svg?color=%2364748B" height="18" alt="" /> DNS · DHCP · IPAM
     </td>
   </tr>
   <tr>
@@ -99,8 +102,8 @@ I'm especially interested in where **Automation, DevOps, Cloud Computing, and Ar
     <td>
       <a href="https://www.atlassian.com/software/jira"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" height="18" alt="" /> Jira</a> &ensp;
       <a href="https://www.atlassian.com/software/confluence"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/confluence/confluence-original.svg" height="18" alt="" /> Confluence</a> &ensp;
-      🧩 Problem Solving &ensp;
-      👥 Collaborative Problem Solving
+      <img src="https://api.iconify.design/mdi/puzzle-outline.svg?color=%23059669" height="18" alt="" /> Problem Solving &ensp;
+      <img src="https://api.iconify.design/mdi/account-group-outline.svg?color=%23047857" height="18" alt="" /> Collaborative Problem Solving
     </td>
   </tr>
 </table>
@@ -146,18 +149,13 @@ I'm especially interested in where **Automation, DevOps, Cloud Computing, and Ar
 ## 📊 GitHub Metrics
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/konarkm68/GitHub-Profile-Statistics/master/generated/overview.svg" height="160" alt="GitHub overview" />
-  <img src="https://raw.githubusercontent.com/konarkm68/GitHub-Profile-Statistics/master/generated/languages.svg" height="160" alt="Top languages" />
+  <img src="./github-metrics.svg" alt="GitHub metrics" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://github.com/konarkm68?tab=followers"><img src="https://img.shields.io/github/followers/konarkm68?style=flat-square&logo=github&label=Followers&color=22D3EE" alt="Followers" /></a>
   <img src="https://komarev.com/ghpvc/?username=konarkm68&style=flat-square&color=8B5CF6&label=Profile+Views" alt="Profile views" />
 </p>
-
----
-
-<div align="center">
 
 ### 🤝 Let's automate, simplify, and build reliable infrastructure together!
 
